@@ -1,6 +1,6 @@
 # Chapter 8 Review: Creating and Connecting Objects
 
-Fork of [polla-fattah/ood-agile-book](https://github.com/polla-fattah/ood-agile-book). Edited files: the chapter [`content/book/chapter-08.md`](content/book/chapter-08.md) and its lecture slides [`content/slides/chapter-08.md`](content/slides/chapter-08.md). Every change in the chapter has a **Reviewer note** next to it explaining why; the slides carry no notes, so their changes are listed below.
+Fork of [polla-fattah/ood-agile-book](https://github.com/polla-fattah/ood-agile-book). Edited files: the chapter [`content/book/chapter-08.md`](content/book/chapter-08.md) and its lecture slides [`content/slides/chapter-08.md`](content/slides/chapter-08.md). Every change in the chapter has a **Reviewer note** next to it explaining why; the slides carry no notes, so their changes are listed below. A formatted report of the whole review is in [`review-report/Chapter-08-Review-Report.pdf`](review-report/Chapter-08-Review-Report.pdf).
 
 ## What the chapter covers
 
