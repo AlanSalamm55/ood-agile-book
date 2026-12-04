@@ -53,4 +53,3 @@ All added code is copied from the book's own companion file (`content/companion/
 
 - **Prose density.** Many paragraphs stack hedges ("does not… does not… is not"). They are accurate but tiring. Fewer, stronger sentences would read better.
 - **Admin text in the chapter body.** Lines about LOs, the module descriptor and the midterm scope belong in an instructor box, not the opening.
-- **Rendering not checked.** Hugo was not available locally, so the new slides were checked for structure (balanced code fences, every slide titled) but not rendered.
